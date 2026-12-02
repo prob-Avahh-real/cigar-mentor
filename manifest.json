@@ -1,0 +1,16 @@
+{
+  "name": "茄塾 · 萌新雪茄赏析带教版",
+  "short_name": "茄塾",
+  "description": "萌新雪茄赏析带教版：12 节带教课、8 段带教实战、知识卡与盲品。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0b08",
+  "theme_color": "#0f0b08",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

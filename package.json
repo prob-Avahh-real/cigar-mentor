@@ -1,0 +1,16 @@
+{
+  "name": "cigar-mentor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "茄塾 · 萌新雪茄赏析带教版（手机 + 手表 + 指环/手杖）",
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs'",
+    "build": "node scripts/build-web.js",
+    "serve": "node scripts/serve.js"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.avahh.cigarmanor",
+  "appName": "茄塾",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "backgroundColor": "#14100b" }
+  }
+}
